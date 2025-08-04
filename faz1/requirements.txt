@@ -1,0 +1,6 @@
+openai
+numpy
+langgraph.prebuilt
+langchain_openai
+langchain-community
+arize-phoenix
